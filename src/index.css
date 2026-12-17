@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .projector-mode {
+    font-size: 18px;
+  }
+}
+
+/* Engineering blueprint subtle grid backdrop */
+.bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(14, 165, 233, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 165, 233, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.dark .bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Bold interactive card elevation */
+.eng-card {
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms ease;
+}
+
+.eng-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -10px rgba(2, 132, 199, 0.18);
+}
+
+.dark .eng-card:hover {
+  box-shadow: 0 14px 32px -12px rgba(56, 189, 248, 0.22);
+}
+
+/* Animated SVG flow stroke */
+.flow-line-animated {
+  stroke-dasharray: 6 6;
+  animation: flow-dash-keyframes 1s linear infinite;
+}
+
+@keyframes flow-dash-keyframes {
+  to {
+    stroke-dashoffset: -12;
+  }
+}
+
+/* Gradient border shimmer accent */
+.hero-accent-bar {
+  background: linear-gradient(90deg, #0ea5e9, #6366f1, #f59e0b, #10b981, #0ea5e9);
+  background-size: 200% 100%;
+  animation: gradient-pan 6s linear infinite;
+}
+
+@keyframes gradient-pan {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-line-animated,
+  .hero-accent-bar,
+  .animate-fade-slide-up,
+  .animate-float-slow,
+  .animate-pulse-ring {
+    animation: none !important;
+  }
+  .eng-card:hover {
+    transform: none;
+  }
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.7);
+}
