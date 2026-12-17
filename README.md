@@ -1,6 +1,6 @@
 # Generative AI Playground — Interactive Academic Learning & SP Edition
 
-[![Open Live Demo](https://img.shields.io/badge/Open%20Live%20Demo-GitHub%20Pages-0284c7?style=for-the-badge)](https://<your-github-username>.github.io/<your-repo-name>/)
+[![Open Live Demo](https://img.shields.io/badge/Open%20Live%20Demo-GitHub%20Pages-0284c7?style=for-the-badge)](https://trisha2025-ok.github.io/Genrativeai/)
 ![Offline Static App](https://img.shields.io/badge/Runtime-100%25%20Client--Side-10b981?style=for-the-badge)
 ![Zero API Keys](https://img.shields.io/badge/Backend-None%20Required-6366f1?style=for-the-badge)
 
